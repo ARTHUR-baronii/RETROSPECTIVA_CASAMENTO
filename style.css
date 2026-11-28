@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf6f2;
+    color: #4d3b35;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* INÍCIO */
+
+.inicio {
+    height: 100vh;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("capa.jpg");
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+}
+
+.overlay {
+    padding: 30px;
+}
+
+.pequeno {
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.inicio h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 110px;
+}
+
+.inicio h1 span {
+    color: #e6c4a8;
+}
+
+.inicio h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+.botao {
+    display: inline-block;
+
+    margin-top: 40px;
+    padding: 15px 35px;
+
+    color: white;
+    text-decoration: none;
+
+    border: 1px solid white;
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: white;
+    color: #4d3b35;
+}
+
+/* RETROSPECTIVA */
+
+.retrospectiva {
+    padding: 100px 10%;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.titulo p {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #b18b70;
+    font-size: 13px;
+}
+
+.titulo h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    margin-top: 15px;
+}
+
+/* MOMENTOS */
+
+.momento {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+
+    max-width: 1200px;
+    margin: auto;
+}
+
+.foto {
+    width: 50%;
+}
+
+.foto img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+
+    border-radius: 5px;
+}
+
+.descricao {
+    width: 50%;
+}
+
+.numero {
+    font-family: 'Great Vibes', cursive;
+    font-size: 70px;
+    color: #c5a184;
+}
+
+.descricao h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.descricao p {
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* FRASE */
+
+.frase {
+    text-align: center;
+    max-width: 850px;
+
+    margin: 120px auto;
+    padding: 40px;
+}
+
+.frase h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #b18b70;
+}
+
+.frase p {
+    margin-top: 25px;
+    letter-spacing: 2px;
+}
+
+/* FINAL */
+
+.encerramento {
+    min-height: 80vh;
+
+    background:
+        linear-gradient(rgba(30,20,20,0.65), rgba(30,20,20,0.65)),
+        url("final.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+
+    padding: 40px;
+}
+
+.encerramento h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 75px;
+}
+
+.encerramento h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin-top: 20px;
+}
+
+.encerramento p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    margin-top: 50px;
+}
+
+.coracao {
+    font-size: 50px;
+    color: #e6c4a8;
+    margin: 20px;
+}
+
+.encerramento h3 {
+    max-width: 700px;
+    margin: 30px auto;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #4d3b35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+
+    .inicio h1 {
+        font-size: 70px;
+    }
+
+    .inicio h2 {
+        font-size: 22px;
+    }
+
+    .retrospectiva {
+        padding: 60px 7%;
+    }
+
+    .titulo h2 {
+        font-size: 45px;
+    }
+
+    .momento {
+        flex-direction: column;
+    }
+
+    .momento.final {
+        flex-direction: column-reverse;
+    }
+
+    .foto,
+    .descricao {
+        width: 100%;
+    }
+
+    .foto img {
+        height: 350px;
+    }
+
+    .descricao h2 {
+        font-size: 28px;
+    }
+
+    .frase {
+        margin: 70px auto;
+        padding: 10px;
+    }
+
+    .frase h2 {
+        font-size: 40px;
+    }
+
+    .encerramento h1 {
+        font-size: 55px;
+    }
+
+    .encerramento h2 {
+        font-size: 22px;
+    }
+}
